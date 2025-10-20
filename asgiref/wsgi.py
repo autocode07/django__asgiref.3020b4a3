@@ -10,6 +10,7 @@ class WsgiToAsgi:
     """
 
     def __init__(self, wsgi_application):
+        """TODO: Implement this function"""
         self.wsgi_application = wsgi_application
 
     async def __call__(self, scope, receive, send):
